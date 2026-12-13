@@ -1,4 +1,4 @@
--- Business Goal: Identify customers eligible for a personalized reward trigger on their every $3^{\text{rd}}$ order based on current-day activity.
+-- Business Goal: Identify customers eligible for a personalized reward trigger on their every third order based on current-day activity.
 with order_seq as(
 select *,
 	   row_number()over(partition by customer_code order by placed_at)as order_no
